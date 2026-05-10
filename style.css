@@ -1,0 +1,100 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Soft Pink & White Gradient */
+    background: #FFDEE9;
+    background: linear-gradient(0deg, #FFDEE9 0%, #B5FFFC 100%);
+    font-family: 'Poppins', sans-serif;
+    color: #444;
+    overflow: hidden;
+    padding: 15px;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    border-radius: 30px;
+    padding: 30px;
+    text-align: center;
+    border: 2px solid white;
+    width: 100%;
+    max-width: 400px; 
+    min-height: 500px;
+    position: relative; 
+    overflow-y: auto; /* Agar wish lambi ho toh scroll ho jaye */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 15px 35px rgba(255, 105, 180, 0.2);
+}
+
+.nickname { 
+    font-family: 'Pacifico', cursive; 
+    color: #ff69b4; 
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+.main-btn, .moving-btn {
+    background: #ff69b4;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(255, 105, 180, 0.3);
+    transition: 0.3s;
+}
+
+.main-btn:hover { background: #ff4da6; transform: scale(1.05); }
+
+.moving-btn { position: absolute; transition: 0.15s ease-out; z-index: 100; }
+
+input {
+    padding: 12px;
+    border-radius: 15px;
+    border: 1px solid #ff69b4;
+    margin-bottom: 15px;
+    width: 85%;
+    text-align: center;
+}
+
+#cake-img { 
+    width: 140px;
+    animation: bounce 2s infinite; 
+    margin: 20px 0;
+}
+
+.wish-text {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #555;
+    text-align: center;
+    background: white;
+    padding: 15px;
+    border-radius: 20px;
+    border-left: 5px solid #ff69b4;
+    margin-top: 10px;
+    animation: fadeIn 1s ease-in;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
